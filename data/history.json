@@ -1,6 +1,6 @@
 {
   "description": "Price history for tracked phones.",
-  "lastUpdated": "2026-09-01T12:08:40.609Z",
+  "lastUpdated": "2026-12-16T01:50:30.749Z",
   "phones": {
     "landvo-i17-pro-max-73-inch-android-15-smartphone-464gb-4g-network-allinone-phone": {
       "name": "Landvo i17 Pro Max 7.3 Inch Android 15 Smartphone 4+64GB 4G Network All-in-One Phone Dual SIM Standby",
@@ -6417,6 +6417,71 @@
           "date": "2026-09-01",
           "price": 200000,
           "scrapedAt": "2026-09-01T12:08:40.598Z"
+        }
+      ]
+    },
+    "out-of-stock-itel-new-itela06-32-gb-black": {
+      "name": "Out of Stock ### Itel New ItelA06 32 GB Black",
+      "productUrl": "https://www.jumia.com.ng/itel-new-itela06-32-gb-black-420715666.html",
+      "imageUrl": "https://ng.jumia.is/cms/0-1-christmas-sale/2026/Brand-day/16-Asus/BD-TOP-STRIP-HS26.gif",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 120000,
+          "scrapedAt": "2026-12-16T01:43:55.905Z"
+        }
+      ]
+    },
+    "out-of-stock-villaon-v45-6524g-2gb-ram-32gb-rom-4000mahandroid-13black": {
+      "name": "Out of Stock ### VILLAON V45 -6.52”-4G 2GB RAM + 32GB ROM- 4000mAh-ANDROID 13-BLACK",
+      "productUrl": "https://www.jumia.com.ng/villaon-v45-6.52-4g-2gb-ram-32gb-rom-4000mah-android-13-black-420404661.html",
+      "imageUrl": "https://ng.jumia.is/cms/0-1-christmas-sale/2026/Brand-day/16-Asus/BD-TOP-STRIP-HS26.gif",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 125000,
+          "scrapedAt": "2026-12-16T01:44:34.876Z"
+        }
+      ]
+    },
+    "atouch-x19-ultra-8gb-ram-512gb-rom-101-android-12-10000-mah-5-1": {
+      "name": "### Atouch X19 Ultra 8gb RAM, 512gb ROM) 10.1 Android 12 - 10,000 Mah 5  (1)",
+      "productUrl": "https://www.jumia.com.ng/atouch-x19-ultra-8gb-ram-512gb-rom-10.1-android-12-10000-mah-416645238.html",
+      "imageUrl": "https://ng.jumia.is/cms/0-1-christmas-sale/2026/Brand-day/16-Asus/BD-TOP-STRIP-HS26.gif",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 125000,
+          "scrapedAt": "2026-12-16T01:45:48.879Z"
+        }
+      ]
+    },
+    "out-of-stock-itel-itela100cs-66-32gb-rom-2gb-ram-dual-sim-8mp-camera-5000mah-nat": {
+      "name": "Out of Stock ### Itel ItelA100Cs 6.6 32gb ROM +2GB RAM - Dual SIM - 8mp camera - 5000mAh - NATURAL BLACK",
+      "productUrl": "https://www.jumia.com.ng/itel-itela100cs-6.6-32gb-rom-2gb-ram-dual-sim-8mp-camera-5000mah-natural-black-420711950.html",
+      "imageUrl": "https://ng.jumia.is/cms/0-1-christmas-sale/2026/Brand-day/16-Asus/BD-TOP-STRIP-HS26.gif",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 150000,
+          "scrapedAt": "2026-12-16T01:47:29.423Z"
+        }
+      ]
+    },
+    "out-of-stock-itel-itela100cs-66-5000mah-8mp-camera-64gb2gb-black": {
+      "name": "Out of Stock ### Itel ItelA100Cs 6.6, 5000mAh , 8mp camera 64GB+2GB black",
+      "productUrl": "https://www.jumia.com.ng/itel-itela100cs-6.6-5000mah-8mp-camera-64gb2gb-black-420741094.html",
+      "imageUrl": "https://ng.jumia.is/cms/0-1-christmas-sale/2026/Brand-day/16-Asus/BD-TOP-STRIP-HS26.gif",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 155000,
+          "scrapedAt": "2026-12-16T01:49:14.851Z"
+        },
+        {
+          "date": "2026-12-16",
+          "price": 160000,
+          "scrapedAt": "2026-12-16T01:50:30.746Z"
         }
       ]
     }

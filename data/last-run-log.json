@@ -1,8 +1,9 @@
 {
-  "timestamp": "2026-12-14T23:46:23.318Z",
-  "status": "WARNING",
-  "message": "No products parsed — check selectors.",
-  "candidatesFound": 0,
-  "specsSucceeded": 0,
-  "specsFailed": 0
+  "timestamp": "2026-12-16T01:50:30.751Z",
+  "status": "SUCCESS",
+  "elapsedSeconds": 534,
+  "candidatesFound": 6,
+  "specsSucceeded": 6,
+  "specsFailed": 0,
+  "totalWritten": 6
 }
